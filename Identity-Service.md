@@ -1,0 +1,1 @@
+First draft of GF Identity Service specification
